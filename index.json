@@ -5,7 +5,7 @@
     {
       "id": "codex-context-ring-restore",
       "name": "Codex Context Ring Restore",
-      "description": "一款尽量还原官方圆环上下文体验的插件：贴近官方圆环的样式、位置与读数逻辑，尽可能保持原生使用感。",
+      "description": "涓€娆惧敖閲忚繕鍘熷畼鏂瑰渾鐜笂涓嬫枃浣撻獙鐨勬彃浠讹細璐磋繎瀹樻柟鍦嗙幆鐨勬牱寮忋€佷綅缃笌璇绘暟閫昏緫锛屽敖鍙兘淇濇寔鍘熺敓浣跨敤鎰熴€?,
       "version": "0.1.2",
       "author": "win9zhx",
       "tags": [
@@ -22,7 +22,7 @@
     {
       "id": "codex-context-used-meter",
       "name": "Codex Context Used Meter",
-      "description": "在 Codex App 对话界面顶部显示当前会话剩余上下文、已用/总 token，并提供轻量进度条和消耗动画。",
+      "description": "鍦?Codex App 瀵硅瘽鐣岄潰椤堕儴鏄剧ず褰撳墠浼氳瘽鍓╀綑涓婁笅鏂囥€佸凡鐢?鎬?token锛屽苟鎻愪緵杞婚噺杩涘害鏉″拰娑堣€楀姩鐢汇€?,
       "version": "33",
       "author": "Minghou-Lei",
       "tags": [
@@ -38,7 +38,7 @@
     {
       "id": "hide-usage-alert",
       "name": "Hide Usage Alert",
-      "description": "隐藏 Codex Desktop 的额度提醒，适合 Codex++ 远程同步搭配 API Key 使用时减少 Free/Plus 账号额度弹窗干扰。",
+      "description": "闅愯棌 Codex Desktop 鐨勯搴︽彁閱掞紝閫傚悎 Codex++ 杩滅▼鍚屾鎼厤 API Key 浣跨敤鏃跺噺灏?Free/Plus 璐﹀彿棰濆害寮圭獥骞叉壈銆?,
       "version": "0.1.1",
       "author": "Ghibli1024",
       "tags": [
@@ -54,7 +54,7 @@
     {
       "id": "codex-token-usage",
       "name": "Codex Token Usage",
-      "description": "在 Codex 每次回复完成后显示本轮调用合计、输入输出、缓存命中、上下文用量和耗时，并支持按会话恢复历史统计。",
+      "description": "鍦?Codex 姣忔鍥炲瀹屾垚鍚庢樉绀烘湰杞皟鐢ㄥ悎璁°€佽緭鍏ヨ緭鍑恒€佺紦瀛樺懡涓€佷笂涓嬫枃鐢ㄩ噺鍜岃€楁椂锛屽苟鏀寔鎸変細璇濇仮澶嶅巻鍙茬粺璁°€?,
       "version": "0.1.7",
       "author": "Albert_Luo",
       "tags": [
@@ -71,7 +71,7 @@
     {
       "id": "codex-list-pagebuster",
       "name": "Codex List Pagebuster",
-      "description": "补强 Codex Desktop 左侧原生会话列表，优先从本地全局历史拉取更多会话，并为无法进入原生列表的旧会话提供兜底入口。",
+      "description": "琛ュ己 Codex Desktop 宸︿晶鍘熺敓浼氳瘽鍒楄〃锛屼紭鍏堜粠鏈湴鍏ㄥ眬鍘嗗彶鎷夊彇鏇村浼氳瘽锛屽苟涓烘棤娉曡繘鍏ュ師鐢熷垪琛ㄧ殑鏃т細璇濇彁渚涘厹搴曞叆鍙ｃ€?,
       "version": "0.1.1",
       "author": "puppnn",
       "tags": [
@@ -80,18 +80,25 @@
         "sidebar",
         "sessions",
         "ui"
-      {
-"id": "codex-zhcn-translate",
-"name": "Codex简体中文汉化",
-"author": "hL091015",
-"script_url": "https://raw.githubusercontent.com/hL091015/CodexPlusPlusScriptMarket/main/scripts/zh_CN汉化.user.js",
-"sha256": "72214D31D425D1CE936B457AA43FCC40DF55F4DE3B9B140F9510C7F392CDC845",
-"description": "Codex客户端全界面简体汉化补丁"
-},
       ],
       "homepage": "https://github.com/BigPizzaV3/CodexPlusPlusScriptMarket",
       "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/main/scripts/codex-list-pagebuster.js",
       "sha256": "756ee2e2a91df449738192ae500de1ab75cbbc7129968982ca37f6f5a9aad78e"
+    },
+    {
+      "id": "codex-zhcn-translate",
+      "name": "Codex绠€浣撲腑鏂囨眽鍖?,
+      "description": "Codex瀹㈡埛绔叏鐣岄潰绠€浣撴眽鍖栬ˉ涓?,
+      "version": "1.0.0",
+      "author": "hL091015",
+      "tags": [
+        "localization",
+        "chinese",
+        "ui"
+      ],
+      "homepage": "https://github.com/hL091015/CodexPlusPlusScriptMarket",
+      "script_url": "https://raw.githubusercontent.com/hL091015/CodexPlusPlusScriptMarket/main/scripts/zh_CN姹夊寲.user.js",
+      "sha256": "72214d31d425d1ce936b457aa43fcc40df55f4de3b9b140f9510c7f392cdc845"
     }
   ]
 }
