@@ -80,18 +80,25 @@
         "sidebar",
         "sessions",
         "ui"
-      {
-"id": "codex-zhcn-translate",
-"name": "Codex简体中文汉化",
-"author": "hL091015",
-"script_url": "https://raw.githubusercontent.com/hL091015/CodexPlusPlusScriptMarket/main/scripts/zh_CN汉化.user.js",
-"sha256": "72214D31D425D1CE936B457AA43FCC40DF55F4DE3B9B140F9510C7F392CDC845",
-"description": "Codex客户端全界面简体汉化补丁"
-},
       ],
       "homepage": "https://github.com/BigPizzaV3/CodexPlusPlusScriptMarket",
       "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/main/scripts/codex-list-pagebuster.js",
       "sha256": "756ee2e2a91df449738192ae500de1ab75cbbc7129968982ca37f6f5a9aad78e"
+    },
+    {
+      "id": "codex-zhcn-translate",
+      "name": "Codex简体中文汉化",
+      "description": "Codex客户端全界面简体汉化补丁",
+      "version": "1.0.0",
+      "author": "hL091015",
+      "tags": [
+        "localization",
+        "chinese",
+        "ui"
+      ],
+      "homepage": "https://github.com/hL091015/CodexPlusPlusScriptMarket",
+      "script_url": "https://raw.githubusercontent.com/hL091015/CodexPlusPlusScriptMarket/main/scripts/zh_CN汉化.user.js",
+      "sha256": "72214d31d425d1ce936b457aa43fcc40df55f4de3b9b140f9510c7f392cdc845"
     }
   ]
 }
